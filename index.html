@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Just Keep Swimming</title>
+		<link rel="stylesheet" href="assets/css/styles.css">
+	</head>
+
+	<body>
+		<header>
+			<div class="image">
+				<img src="./assets/img/mask.png">
+			</div>
+		</header>
+
+		<div style="height:200px"></div>
+
+		<main>
+
+			<p>
+				On his first day of school, Nemo gets taken by scuba divers.
+				His dad, Marlin, watches from the coral reef. 
+				He regrets letting Nemo out of his sight, and he worries about how he will get his son back.
+				As he begins to plan how he will find his son, he meets Dory, a blue tang fish. 
+				She says she knows where the boat went. 
+				Marlin is suspicious, but he ultimately just wants his son back, so he follows Dory. 
+			</p>
+
+			<div style="height:100px"></div>
+
+			<div class="image">
+				<img src="./assets/img/dory and marlin.png">
+			</div>
+
+			<p>
+				At first, she leads him to a sunken submarine. 
+				Here, three sharks named Bruce, Anchor, and Chum are having a shark meeting. 
+				While Dory and the sharks talk about food and friends, Marlin finds a scuba mask that belongs to the divers that took his son. 
+				Somehow, Dory's nose begins bleeding and the scene develops into a complete feeding frenzy. 
+				In the chaos, they drop the scuba mask to the darkest and deepest parts of the ocean. <br>
+				<br>
+				Scroll down to the bottom of the ocean to retrieve the scuba mask.
+
+			</p>
+
+			<div class="image">
+				<img src="./assets/img/sharks.png">
+
+
+			</div>
+
+			<div style="height: 1500px"> </div>
+
+
+			<p>
+				As Dory and Marlin explore the darkness, Dory sees a bright light in the distance.
+			</p>
+
+			<div style="height: 200px"> </div>
+
+
+
+			<div class="lightimage">
+				<img src="./assets/img/light.png" alt="light">
+			</div>
+
+			<div style="height:300px"></div>
+					
+				<p>
+					Once they get closer, they realize what it really is. 
+
+				</p>
+
+				<div class="hover-swap">
+				<img src="./assets/img/light.png" alt="Default view" class="base-img">
+				<img src="./assets/img/anglerfish3.png" alt="Hover view" class="top-img">
+				</div>
+
+				<style>
+				.hover-swap {
+					position: relative;
+					width: 600px;
+					height: 600px;
+					top: 40px; 
+					right: -300px;
+
+		
+				}
+
+				.hover-swap .base-img {
+					display: block;
+					width: 100%;
+					height: 100%;
+					object-fit: cover;
+					opacity: 1;
+					transition: opacity 0.25s ease;
+				}
+
+				.hover-swap .top-img {
+					position: absolute;
+					top: 50%;
+					left: 50%;
+					transform: translate(-50%, -50%);
+					width: 600px;
+					max-width: none;
+					height: auto;
+					z-index: 10;
+					pointer-events: none;
+					opacity: 0;
+					transition: opacity 0.25s ease;
+				}
+
+				.hover-swap:hover .base-img {
+					opacity: 0;
+				}
+
+
+				.hover-swap:hover .top-img {
+					opacity: 1;
+				}
+				</style>
+			
+
+				<p>
+					That light belongs to an anglerfish, and once it spots them, it immediately begins chasing them. 
+					As they run from the anglerfish, Dory uses the light to illuminate the scuba mask and read out the address. 
+					It reads P. Sherman 42 Wallaby Way, Sydney, Australia. 
+
+				</p>
+
+				<div class="maskimage">
+					<img src="./assets/img/scubamask.png">
+				</div>
+
+				<div style="height: 200px"></div>
+
+					Eventually they escape the anglerfish and ask a moonfish for directions to this address.  
+					The moonfish tells them to take the EAC, the Eastern Australian Current.
+				</p>
+
+				<div style="height: 200px"> </div>
+
+
+				<p>
+					<a href="turtles.html" style="float: right; font-size: 20px; color:white; margin-bottom: 50px;">
+						<span id="toggle"> Click here to find the EAC</span>
+						</a>
+				</div>
+				</p>
+
+				<script src="./assets/js/main.js"></script>
+
+
+		</main>
+
+		
+	</body>
+
+</html>
